@@ -1,0 +1,49 @@
+================================================================================
+AI VIDEO INTELLIGENCE & CONTENT MODERATION PLATFORM
+PROMPT HISTORY
+================================================================================
+All prompts provided by the user during this project are saved here in order.
+================================================================================
+
+--------------------------------------------------------------------------------
+PROMPT #1 — 2026-03-22
+--------------------------------------------------------------------------------
+Project 6: AI Video Intelligence & Content Moderation Platform
+
+What it is? A system that analyzes live and recorded videos for content, safety,
+and insights.
+
+Real-World Use: YouTube-like platforms, edtech, social media, surveillance.
+
+Full ML Suite:
+- Video frame analysis
+- Audio NLP
+- Hate speech & toxicity detection
+- Face & object detection
+- Real-time moderation decisions
+- Analytics & reporting
+
+Tech Stack:
+- Computer Vision models
+- Audio NLP
+- Kafka video streams
+- GPU inference
+- Scalable cloud infra
+
+This is the project which you have to build. I have already provided you the
+.cloud file. First of all, update my .cloud files according to this project.
+You consider yourself as a super architect, and by considering yourself as a
+super architect, prepare or modify or update my rules according to this project.
+Also create cloud.md file and prompt.txt file. In prompt.txt file, you have to
+save all my prompts which I am providing you. Do not hesitate to pick the tech
+stack. You are free to pick any tech stack which suits my project. Once you
+start building the project, just let me know what settings I have to do, what
+credentials I have to provide. I'll provide you, but before that, just prepare,
+update, or modify the rules first. Prepare the cloud.md file and define the
+rules by considering yourself as a super expert, experienced architect according
+to my project. Have to start building the project right now. Firstly, update
+the rules.
+
+================================================================================
+END OF PROMPTS
+================================================================================

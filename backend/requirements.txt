@@ -1,0 +1,86 @@
+# ── Web Framework ─────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+httpx==0.27.0
+
+# ── Settings & Config ─────────────────────────────────────────────
+pydantic==2.7.1
+pydantic-settings==2.3.0
+python-dotenv==1.0.1
+
+# ── Database ──────────────────────────────────────────────────────
+sqlalchemy==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+pgvector==0.3.2
+
+# ── Redis ─────────────────────────────────────────────────────────
+redis[hiredis]==5.0.4
+
+# ── Kafka ─────────────────────────────────────────────────────────
+aiokafka==0.10.0
+confluent-kafka==2.4.0
+fastavro==1.9.4
+
+# ── Task Queue ────────────────────────────────────────────────────
+celery[redis]==5.4.0
+kombu==5.3.4
+flower==2.0.1
+
+# ── Object Storage ────────────────────────────────────────────────
+aioboto3==13.0.0
+boto3==1.34.100
+
+# ── Authentication ────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+PyJWT==2.8.0
+
+# ── ML / Computer Vision ─────────────────────────────────────────
+torch==2.3.0
+torchvision==0.18.0
+ultralytics==8.2.10
+opencv-python-headless==4.9.0.80
+Pillow==10.3.0
+numpy==1.26.4
+
+# ── ML / Audio ────────────────────────────────────────────────────
+openai-whisper==20231117
+pyannote.audio==3.1.1
+librosa==0.10.2
+soundfile==0.12.1
+
+# ── ML / NLP ──────────────────────────────────────────────────────
+transformers==4.41.1
+tokenizers==0.19.1
+datasets==2.19.1
+scikit-learn==1.4.2
+
+# ── Triton Inference Client ───────────────────────────────────────
+tritonclient[grpc,http]==2.45.0
+
+# ── Video Processing ─────────────────────────────────────────────
+ffmpeg-python==0.2.0
+imageio==2.34.1
+imageio-ffmpeg==0.5.1
+
+# ── Perceptual Hashing ────────────────────────────────────────────
+imagehash==4.3.1
+
+# ── Logging & Observability ──────────────────────────────────────
+structlog==24.2.0
+prometheus-client==0.20.0
+opentelemetry-api==1.24.0
+opentelemetry-sdk==1.24.0
+opentelemetry-instrumentation-fastapi==0.45b0
+opentelemetry-exporter-otlp==1.24.0
+sentry-sdk[fastapi]==2.3.1
+
+# ── Utilities ────────────────────────────────────────────────────
+tenacity==8.3.0
+python-magic==0.4.27
+aiofiles==23.2.1
+orjson==3.10.3
+arrow==1.3.0
+ulid-py==1.1.0
